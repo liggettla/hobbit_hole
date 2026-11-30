@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two-week New Zealand travel itinerary for four, planned around the 2027 Middle-earth Halfling Marathon.">
+  <title>New Zealand: Middle-earth Race &amp; Country Tour</title>
+  <style>
+    :root { color-scheme: light dark; --ink: #20302b; --muted: #586760; --accent: #245c45; --gold: #d3a74f; --paper: #fffefa; --page: #f0f3ef; --line: #d9e1d9; --link: #155e9a; --callout: #f8f3e7; --card: #fff; --table-head: #edf3ee; --shadow: #1f332014; }
+    @supports (color: light-dark(black, white)) {
+      :root {
+        --ink: light-dark(#20302b, #e7eee9);
+        --muted: light-dark(#586760, #b3c2b9);
+        --accent: light-dark(#245c45, #a9c5f5);
+        --gold: light-dark(#d3a74f, #e4bd67);
+        --paper: light-dark(#fffefa, #191e28);
+        --page: light-dark(#f0f3ef, #10131a);
+        --line: light-dark(#d9e1d9, #303744);
+        --link: light-dark(#155e9a, #9bc4ff);
+        --callout: light-dark(#f8f3e7, #252533);
+        --card: light-dark(#fff, #202632);
+        --table-head: light-dark(#edf3ee, #272f3d);
+        --shadow: light-dark(#1f332014, #0008);
+        --ink: light-dark(#20302b, #e6e9ef);
+        --muted: light-dark(#586760, #a6afbd);
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 1000px; margin: 2rem auto; padding: 2rem; background: var(--paper); box-shadow: 0 8px 32px var(--shadow); }
+    h1, h2, h3 { line-height: 1.2; color: var(--accent); }
+    h1 { margin: 0 0 .4rem; font-size: clamp(2rem, 5vw, 3.1rem); }
+    h2 { margin-top: 2.4rem; padding-bottom: .4rem; border-bottom: 2px solid var(--line); }
+    h3 { margin-bottom: .35rem; }
+    a { color: var(--link); text-underline-offset: .15em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .lede { color: var(--muted); font-size: 1.08rem; }
+    .theme-toggle { display: grid; width: 2.5rem; height: 2.5rem; margin: 0 0 1rem auto; padding: 0; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); font: inherit; font-size: 1.15rem; line-height: 1; cursor: pointer; }
+    .theme-toggle:hover { border-color: var(--accent); }
+    .theme-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .callout { padding: 1rem 1.2rem; border-left: 5px solid var(--gold); background: var(--callout); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .card { padding: 1rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--card); }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { padding: .7rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--table-head); }
+    .day { margin: 1.15rem 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--line); }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+    @media (max-width: 650px) { main { margin: 0; padding: 1.15rem; } table { display: block; overflow-x: auto; } }
+    @media print { :root { color-scheme: light !important; } body { background: #fff; } main { max-width: none; margin: 0; padding: 0; box-shadow: none; } .theme-toggle { display: none; } a { color: inherit; } }
+  </style>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("nz-itinerary-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.style.colorScheme = savedTheme;
+      }
+    } catch (error) {
+      console.warn("Could not load the saved theme preference.", error);
+    }
+  </script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="lede">Planning date: 29 November 2026 · Research itinerary, not a reservation or live fare quote</p>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme" hidden>🌙</button>
+    <h1>New Zealand: Middle-earth Race &amp; Country Tour</h1>
+    <p class="lede">Four travelers · Depart the U.S. Monday 15 March 2027; arrive Auckland Wednesday 17 March · Michelle and Marco: 6 nights · Kristen and Alex: 13 nights</p>
+  </header>
+
+  <section class="callout">
+    <strong>Selected outbound plan:</strong> the Boston pair flies BOS–JFK, the Columbus pair flies CMH–JFK, and all four meet at JFK for the Air New Zealand nonstop to Auckland on 15 March. Their return dates remain separate: 23 March for Michelle and Marco, 30 March for Kristen and Alex. The Matamata drive is scheduled for Friday 19 March, the official bib-pickup day.
+  </section>
+
+  <h2>Starting information</h2>
+  <table>
+    <thead><tr><th>Travelers</th><th>Home airport</th><th>Trip length</th><th>Approximate total budget</th></tr></thead>
+    <tbody>
+      <tr><td>Kristen and Alex</td><td>Boston (BOS)</td><td>About 2 weeks</td><td>$10,000 per pair; willing to spend more</td></tr>
+      <tr><td>Michelle and Marco</td><td>Columbus (CMH)</td><td>About 1 week</td><td>$5,000 per pair; prefer not to exceed this</td></tr>
+    </tbody>
+  </table>
+  <p>Budgets should cover flights, lodging, meals, and other trip costs. All four travelers are already registered for the race. The itinerary is based on the provided <a href="Travel%20Suggestions/Itinerary%20Highlights_Final.md">sample trip notes</a>, including its Rotorua suggestions.</p>
+
+  <h2>Race details</h2>
+  <p>The <a href="https://www.hobbitontours.com/halflingmarathon/">official Middle-earth Halfling Marathon page</a> lists the 2027 event for <strong>Saturday, 20 March 2027</strong>. It currently says registrations are full, with a cancelled-entry re-release scheduled for 4 February 2027; that should not affect the group if each registration is confirmed in Event Plus.</p>
+  <ul>
+    <li>Eleventy-first 11.1 km run: 3:10 pm; walk: 3:20 pm.</li>
+    <li>Early check-in: Friday, 19 March, 3:00–8:00 pm. Check-in is at The Hub, The Shire's Rest, 501 Buckland Road, Hinuera, Matamata.</li>
+    <li>Prizegiving: 6:00 pm. The course includes the movie set, but the interior Hobbit Holes are not accessible during the race.</li>
+    <li>The FAQ describes free event transport from Matamata Information Centre and Cambridge Town Hall. Confirm times and each registrant's transport/parking selection with the event team.</li>
+  </ul>
+
+  <h2>Flights to price first</h2>
+  <p><strong>Selected outbound:</strong> both pairs position separately to JFK on Monday, 15 March, then all four share Air New Zealand's nonstop JFK–AKL flight, 8:25 pm Monday to 7:30 am Wednesday, 17 March (18 hr 5 min). A Google Flights search for <strong>four adults</strong> showed this nonstop at <strong>$5,029 total one way</strong>. This is a dynamic snapshot, not a held fare; confirm four seats together, exact flight details, and baggage fees before booking.</p>
+  <table>
+    <thead><tr><th>Search</th><th>Date</th><th>Compare</th></tr></thead>
+    <tbody>
+      <tr><td>BOS to AKL, returning 30 Mar</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=round%20trip%20flights%20from%20BOS%20to%20AKL%20departing%20March%2015%202027%20returning%20March%2030%202027">Exact-date search; set 2 adults</a></td></tr>
+      <tr><td>CMH to AKL, returning 23 Mar</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=round%20trip%20flights%20from%20CMH%20to%20AKL%20departing%20March%2015%202027%20returning%20March%2023%202027">Exact-date search; set 2 adults</a></td></tr>
+      <tr><td>JFK to AKL, returning 30 Mar</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=round%20trip%20flights%20from%20JFK%20to%20AKL%20departing%20March%2015%202027%20returning%20March%2030%202027">Exact-date search; set 2 adults</a></td></tr>
+      <tr><td>JFK to AKL, returning 23 Mar</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=round%20trip%20flights%20from%20JFK%20to%20AKL%20departing%20March%2015%202027%20returning%20March%2023%202027">Exact-date search; set 2 adults</a></td></tr>
+      <tr><td>JFK to AKL, shared outbound for all four</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=one%20way%20flights%20from%20JFK%20to%20AKL%20on%20March%2015%202027">Exact-date one-way search; set 4 adults</a></td></tr>
+      <tr><td>BOS to JFK</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=one%20way%20flights%20from%20BOS%20to%20JFK%20on%20March%2015%202027">One-way options</a></td></tr>
+      <tr><td>CMH to JFK</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=one%20way%20flights%20from%20CMH%20to%20JFK%20on%20March%2015%202027">One-way options</a></td></tr>
+      <tr><td>BOS to CMH</td><td>15 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=one%20way%20flights%20from%20BOS%20to%20CMH%20on%20March%2015%202027">One-way options</a></td></tr>
+      <tr><td>AKL to CHC domestic flight</td><td>23 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=one%20way%20flight%20from%20AKL%20to%20CHC%20on%20March%2023%202027">Search one-way options</a></td></tr>
+      <tr><td>ZQN to BOS return</td><td>30 Mar 2027</td><td><a href="https://www.google.com/travel/flights?q=flights%20from%20ZQN%20to%20BOS%20on%20March%2030%202027">Search flight options</a></td></tr>
+    </tbody>
+  </table>
+  <h3>Selected outbound flight order — Monday, 15 March</h3>
+  <div class="grid">
+    <article class="card">
+      <h3>1. Boston pair: BOS → JFK</h3>
+      <ol>
+        <li>Candidate: JetBlue nonstop, 5:45 am → 7:01 am. The one-adult search showed fares from $113; one carry-on was included, checked baggage was not.</li>
+        <li>Allow 11 hr 24 min at JFK before the shared international flight. The positioning and international flights may be separate tickets, so account for baggage recheck and terminal transfer.</li>
+      </ol>
+    </article>
+    <article class="card">
+      <h3>1. Columbus pair: CMH → JFK</h3>
+      <ol>
+        <li>Candidate: Delta nonstop, 7:10 am → 9:03 am. The one-adult search showed fares from $214; one carry-on was included, checked baggage was not.</li>
+        <li>Allow 9 hr 22 min at JFK before the shared international flight. Reprice this positioning flight for two adults and confirm baggage terms.</li>
+      </ol>
+    </article>
+  </div>
+  <section class="callout">
+    <h3>2. All four together: JFK → AKL</h3>
+    <p>Air New Zealand nonstop, departing 8:25 pm Mon 15 Mar and arriving 7:30 am Wed 17 Mar (18 hr 5 min). The four-adult search showed $5,029 total one way for this option. Confirm the flight number, four-seat inventory, and final fare before purchase.</p>
+  </section>
+  <h3>Backup option: share UA 917 via SFO</h3>
+  <table>
+    <thead><tr><th>Pair</th><th>Itinerary to join UA 917</th><th>Round-trip total for two adults</th></tr></thead>
+    <tbody>
+      <tr><td>Kristen and Alex</td><td>United UA 1232, BOS 5:45 pm Mon 15 Mar → SFO 9:41 pm; connect 1 hr 4 min to United UA 917, SFO 10:45 pm → AKL 8:10 am Wed 17 Mar</td><td><strong>$3,299</strong> (BOS–AKL, 15–30 Mar)</td></tr>
+      <tr><td>Michelle and Marco</td><td>United UA 1123, CMH 3:27 pm Mon 15 Mar → SFO 5:50 pm; connect 4 hr 55 min to the same United UA 917, SFO 10:45 pm → AKL 8:10 am Wed 17 Mar</td><td><strong>$2,602</strong> (CMH–AKL, 15–23 Mar)</td></tr>
+      <tr><td>Boston alternative (does not share UA 917)</td><td>United/Air New Zealand, BOS 8:15 am Mon 15 Mar → AKL 5:00 am Wed 17 Mar via LAX (8 hr 9 min connection)</td><td><strong>$3,299</strong> for two adults</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Backup snapshot:</strong> the earlier two-adult BOS–AKL and CMH–AKL searches totaled $5,901 for both round trips, but the Boston SFO connection is only 1 hr 4 min. Treat this as a fallback, not the selected flight plan.</p>
+  <h3>Return order — separate by pair</h3>
+  <div class="grid">
+    <article class="card">
+      <h3>Michelle and Marco — return search date 23 Mar</h3>
+      <ol><li>AKL → JFK: choose and confirm the return flight.</li><li>JFK → CMH: book a separate positioning flight with a generous buffer, or stay overnight in New York if needed.</li></ol>
+    </article>
+    <article class="card">
+      <h3>Kristen and Alex — return search date 30 Mar</h3>
+      <ol><li>ZQN → AKL, then AKL → JFK: confirm the domestic and international flights and connection protection.</li><li>JFK → BOS: book separately with a generous buffer, or stay overnight in New York if needed.</li></ol>
+    </article>
+  </div>
+  <p>The earlier two-adult JFK–AKL round-trip searches showed $3,020 for the 23 Mar return date and $3,220 for 30 Mar; those fares included the selected nonstop outbound, but the return flights were not verified. These amounts do not include the separate BOS/CMH positioning flights. Recheck return timing, through-ticket protection, and total cost before booking.</p>
+  <h3>Fallback: Boston via Columbus (not nonstop to New Zealand)</h3>
+  <p>There is no nonstop CMH–AKL flight. The Boston pair could fly BOS–CMH, then join UA 1123 (CMH 3:27 pm → SFO 5:50 pm) and UA 917 to Auckland. A one-adult search showed a Delta BOS–CMH nonstop at 8:50 am → 11:14 am for $272, leaving 4 hr 13 min before UA 1123. This is feasible on the timetable but a risky self-transfer if sold as separate tickets; prefer a protected through-ticket or travel to Columbus the day before. It also adds the positioning fare and a separate return-to-Boston leg.</p>
+  <p><strong>Booking approach:</strong> first reprice BOS–JFK and CMH–JFK for two adults each, then confirm and book the JFK–AKL nonstop for all four on the same departure (ideally one four-person outbound reservation). Book the 23 Mar and 30 Mar returns separately by pair, and leave generous time for any JFK self-transfer.</p>
+
+  <h2>Selected hotels</h2>
+  <p>These are the selected properties, not bookings. March 2027 availability and prices have not been confirmed; request flexible cancellation where offered. For the shared stays, book one apartment/unit for four and confirm the exact bedding directly with the property. Reserve the Matamata stay first.</p>
+  <table>
+    <thead><tr><th>Nights</th><th>Base / first choice</th><th>Research link and notes</th></tr></thead>
+    <tbody>
+      <tr><td>17–19 Mar (2)</td><td>Auckland: Adina Auckland Britomart</td><td><a href="https://adinahotels.com/en/apartments/auckland-britomart/">Request a two-bedroom apartment</a>. Official listing says 75–85 m² and sleeps 4–5, with a kitchen, living area, and laundry. Confirm beds and airport-transfer plan.</td></tr>
+      <tr><td>19–21 Mar (2)</td><td>Matamata: Matamata Central Motel</td><td><a href="https://www.matamatacentralmotel.co.nz/accommodation-matamata.html">Request the two-bedroom Family Unit</a> or <a href="https://www.freeonlinebooking.com/Reservations/Search.aspx?PropertyGUID=5a88ebb9-b036-4a0f-8464-d69b4e81d819">book direct</a>. Official listing: max 6, one king plus two singles, kitchen, parking beside the unit. This fits four but is not two queen beds; confirm bedding. Town location supports the official Matamata shuttle option.</td></tr>
+      <tr><td>21–23 Mar (2)</td><td>Rotorua: Regal Palms Resort</td><td><a href="https://regalpalms.co.nz/accommodation/">Request the Superior Two Bedroom Apartment</a>. Official listing says it accommodates up to 5; confirm beds and occupancy. Resort-style setup for recovery; drive/taxi to central dining.</td></tr>
+      <tr><td>23–25 Mar (2)</td><td>Christchurch: Hotel 115</td><td><a href="https://hotel115.co.nz/">Book direct</a>. Selected for its central location by Cathedral Square, New Regent Street, cafes, and restaurants.</td></tr>
+      <tr><td>25–26 Mar (1)</td><td>Lake Tekapo: Peppers Bluewater Resort</td><td><a href="https://www.peppers.co.nz/bluewater/">Hotel room for two</a>. Lakefront-area resort with free parking and on-site dining; select a standard room unless a villa's rate is close.</td></tr>
+      <tr><td>26–30 Mar (4)</td><td>Queenstown: Novotel Queenstown Lakeside</td><td><a href="https://novotelqueenstownlakeside.co.nz/accommodation/lakeside-twin-room/">Lakeside Twin Room</a> has two double beds. Central lakefront base for walking and Milford coach pickup; valet parking costs extra. Compare direct rates with eligible Amex Travel options.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Race-night backup:</strong> search Cambridge or Hamilton only if the official event transport or parking plan is confirmed. Avoid a distant hotel requiring a late drive after prizegiving.</p>
+
+  <h2>Day-by-day plan</h2>
+  <h3>Shared week — all four travelers</h3>
+  <article class="day"><h3>Mon, 15 Mar — Depart the U.S.</h3><p><strong>Boston pair:</strong> BOS–JFK positioning flight. <strong>Columbus pair:</strong> CMH–JFK positioning flight. Meet at JFK and all four board the Air New Zealand nonstop to AKL at 8:25 pm. The date-line crossing means arrival is Wednesday, 17 March. Reconfirm domestic flight times and four seats on the shared flight before purchase.</p></article>
+  <article class="day"><h3>Wed, 17 Mar — Arrive Auckland</h3><p>Arrive at AKL, complete border and biosecurity formalities, and transfer to Adina Auckland Britomart. Keep the day light: food, water, a short waterfront walk, and an early night. Stay Auckland.</p></article>
+  <article class="day"><h3>Thu, 18 Mar — Auckland / time-zone adjustment</h3><p>Take an easy waterfront, Viaduct Harbour, and Wynyard Quarter day; avoid a long excursion before the race-week drive. Dinner at <a href="https://www.skycityauckland.co.nz/restaurants/depot/">Depot Eatery</a>; check hours and reserve if available. Stay Auckland.</p></article>
+  <article class="day"><h3>Fri, 19 Mar — Drive to Matamata and bib pickup</h3><p>Check out and leave Auckland in the morning, allowing about 2–2.5 hours plus a rest stop for the drive to Matamata. Check in at Matamata Central Motel, then attend official early check-in at The Hub, The Shire's Rest, between 3:00 and 8:00 pm. Keep the rest of the day light, confirm event shuttle/parking, and prepare race kit. Stay Matamata.</p></article>
+  <article class="day"><h3>Sat, 20 Mar — Middle-earth race</h3><p>Eleventy-first Run starts at 3:10 pm; walk starts at 3:20 pm; prizegiving is at 6:00 pm. Allow generous time for check-in, warm-up, and transport. Do not schedule a long drive afterward. Stay Matamata.</p></article>
+  <article class="day"><h3>Sun, 21 Mar — Matamata to Rotorua</h3><p>After a relaxed morning, drive about 1 hour to Rotorua and check in at Regal Palms Resort. Optional: book a standard <a href="https://www.hobbitontours.com/experiences/hobbiton-movie-set-tour/">Hobbiton Signature Tour</a> if the group wants the guided tour and interior Hobbit Hole not included during the race. Otherwise prioritize recovery. Evening option: <a href="https://www.treewalk.co.nz/">Redwoods Treewalk</a>; check hours and booking requirements. Stay Rotorua.</p></article>
+  <article class="day"><h3>Mon, 22 Mar — Rotorua geothermal and Māori culture</h3><p>Book <a href="https://www.tepuia.com/experiences/">Te Puia's Te Rā guided experience</a>. Optional evening: separate <a href="https://www.tepuia.com/experiences/">Te Pō dinner and cultural experience</a>. Dinner alternative: <a href="https://www.google.com/maps/search/?api=1&amp;query=Eat+Streat+Rotorua">Eat Streat</a> or <a href="https://www.google.com/maps/search/?api=1&amp;query=Atticus+Finch+Rotorua">Atticus Finch</a>; check hours and reserve. Stay Rotorua.</p></article>
+  <article class="day"><h3>Tue, 23 Mar — Groups split</h3><p><strong>Michelle and Marco:</strong> drive Rotorua to AKL (allow about 3 hours plus rental return and check-in), then return via AKL–JFK–CMH; confirm the international and domestic flights and allow a generous JFK connection or overnight. <strong>Kristen and Alex:</strong> drive to AKL, return the North Island car, and fly to CHC; allow a substantial buffer. Pick up the South Island rental car and check in at Hotel 115. Stay Christchurch.</p></article>
+
+  <h3>Boston pair — South Island extension</h3>
+  <article class="day"><h3>Wed, 24 Mar — Christchurch</h3><p>Botanic Gardens and central city at an easy pace. Dinner at <a href="https://riverside.nz/">Riverside Market</a>. Stay Christchurch.</p></article>
+  <article class="day"><h3>Thu, 25 Mar — Christchurch to Lake Tekapo</h3><p>Drive about 3 hours with breaks. Visit the lakefront and Church of the Good Shepherd; optional <a href="https://www.darkskyproject.co.nz/">Dark Sky Project</a> stargazing if weather and availability cooperate. Stay Lake Tekapo.</p></article>
+  <article class="day"><h3>Fri, 26 Mar — Tekapo via Aoraki/Mount Cook to Queenstown</h3><p>Allow most of the day for a scenic 4–5 hours of wheel time plus stops. If conditions and energy allow, take a short walk at Aoraki/Mount Cook; avoid a long hike before the full drive. Stay Queenstown.</p></article>
+  <article class="day"><h3>Sat, 27 Mar — Queenstown</h3><p>Lakefront, gardens, and optional <a href="https://queenstown.skyline.co.nz/">Skyline gondola/luge</a>. Dinner: <a href="https://www.fergburger.com/">Fergburger</a> for casual food or <a href="https://www.bluekanu.co.nz/">Blue Kanu</a> for a sit-down meal; reserve the latter. Stay Queenstown.</p></article>
+  <article class="day"><h3>Sun, 28 Mar — Milford Sound day tour</h3><p>Book a Queenstown coach-and-cruise tour rather than driving after the long race trip. <a href="https://www.realnz.com/en/experiences/day-cruises/milford-sound-signature-cruise/">RealNZ's cruise page</a> lists cruise departures and optional lunch; choose a package that explicitly includes Queenstown transfers. Expect a very long day and confirm pickup and cancellation terms. Stay Queenstown.</p></article>
+  <article class="day"><h3>Mon, 29 Mar — Queenstown / Arrowtown</h3><p>Weather and rest buffer: choose a short lakefront walk, Arrowtown, or Skyline. March–October stargazing is seasonal; check the <a href="https://queenstown.skyline.co.nz/">Skyline experience calendar</a>. Book a farewell dinner. Stay Queenstown.</p></article>
+  <article class="day"><h3>Tue, 30 Mar — Fly home</h3><p>Return the rental car and fly ZQN–AKL–JFK–BOS. Confirm the AKL–JFK return and book JFK–BOS with a generous buffer; if that connection is unprotected or too tight, stay overnight in New York. If ZQN–AKL–JFK is not protected, add an Auckland overnight.</p></article>
+
+  <h2>Restaurants</h2>
+  <div class="grid">
+    <section class="card"><h3>Auckland</h3><p><a href="https://www.skycityauckland.co.nz/restaurants/depot/">Depot</a> — casual first-night meal; check hours and table policy.</p></section>
+    <section class="card"><h3>Matamata</h3><p>Choose an open venue from the <a href="https://matamatanz.co.nz/">local visitor directory</a>; keep the pre-race meal simple.</p></section>
+    <section class="card"><h3>Rotorua</h3><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Eat+Streat+Rotorua">Eat Streat</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Atticus+Finch+Rotorua">Atticus Finch</a>, or the <a href="https://www.tepuia.com/experiences/">Te Pō</a> dinner experience.</p></section>
+    <section class="card"><h3>Christchurch</h3><p><a href="https://riverside.nz/">Riverside Market</a> — convenient choice with flexible options.</p></section>
+    <section class="card"><h3>Queenstown</h3><p><a href="https://www.fergburger.com/">Fergburger</a> for casual food; <a href="https://www.bluekanu.co.nz/">Blue Kanu</a> for a reserved dinner; <a href="https://queenstown.skyline.co.nz/things-to-do/stratosfare-restaurant-queenstown/">Skyline Stratosfare</a> for a splurge.</p></section>
+  </div>
+  <p>Restaurant links are candidates, not reservations. Check hours, menus, dietary needs, and booking terms before the trip.</p>
+
+  <h2>Transport and practical details</h2>
+  <ul>
+    <li>North Island: one vehicle for four adults and luggage, Auckland pickup 19 March and airport return 23 March. Confirm luggage capacity, insurance excess, fees, driver requirements, and driving on the left.</li>
+    <li>Race day: use the official Matamata/Cambridge shuttle if its timetable suits; otherwise arrange parking/driver beforehand. Do not rely on rideshare at the rural venue.</li>
+    <li>South Island: Boston pair rental CHC–ZQN; check one-way fees. New Zealand roads are slower and narrower than U.S. highways. Do not drive tired after Milford.</li>
+    <li>Confirm each traveler's entry requirements using <a href="https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/">Immigration New Zealand NZeTA guidance</a>; apply only through official channels and verify any IVL charge.</li>
+    <li>Review the <a href="https://www.travellerdeclaration.govt.nz/">New Zealand Traveller Declaration</a> and current biosecurity rules. Declare food, outdoor gear, and hiking footwear; clean shoes and equipment.</li>
+    <li>Save the rental roadside number, monitor road/weather alerts, and carry insurance suitable for hiking and booked activities.</li>
+  </ul>
+
+  <h2>Budget reality check (USD)</h2>
+  <p>The airfare figures above are a live Google Flights snapshot for the proposed dates; lodging availability/rates and the rest of the trip costs remain unquoted. Ranges below are broad planning allowances, not guaranteed totals; exchange rates, baggage, insurance, room rates, and activity choices change the totals. Race entry is excluded because the group is already registered.</p>
+  <table>
+    <thead><tr><th>Pair</th><th>International flights</th><th>Lodging</th><th>Local transport / domestic flight</th><th>Food and activities</th><th>Planning total</th></tr></thead>
+    <tbody>
+      <tr><td>Michelle and Marco, 6 nights</td><td>$2,400–$4,200</td><td>$700–$1,500 shared-room share</td><td>$500–$1,000</td><td>$1,000–$1,800</td><td><strong>$4,600–$8,500</strong></td></tr>
+      <tr><td>Kristen and Alex, 13 nights</td><td>$2,400–$4,200</td><td>$2,000–$3,600</td><td>$1,000–$1,800</td><td>$1,800–$3,000</td><td><strong>$7,200–$12,600</strong></td></tr>
+    </tbody>
+  </table>
+  <p><strong>Implication:</strong> these broad budget ranges have not been repriced for the new dates or selected hotels. The $5,000 Columbus-pair cap remains tight and may be exceeded by airfare plus the race-week room. Keep free/low-cost activities and compare refundable hotel totals before booking; the Boston-pair $10,000 target will require controlled airfare and activity costs.</p>
+
+  <h2>Amex Platinum and points</h2>
+  <ul>
+    <li>Compare Auckland and Queenstown stays on Amex Travel with the hotel's direct flexible rate, after taxes. Check the property-specific Fine Hotels + Resorts / The Hotel Collection terms. <a href="https://www.americanexpress.com/en-us/travel/platinum-card-hotel-programs/">Current Platinum hotel-program terms</a> state that from 1 January 2027, Fine Hotels + Resorts bookings need at least two nights for the lodging credit; The Hotel Collection also requires two consecutive nights. Benefits depend on account and property.</li>
+    <li>In Matamata and Tekapo prioritize location, bed layout, and cancellation terms over premium-hotel benefits.</li>
+    <li>Compare cash and points for flights. Do not transfer Membership Rewards until award seats and the full itinerary are confirmed; transfers are often irreversible.</li>
+    <li>Check lounge access for the specific airports and card version; do not assume every New Zealand domestic lounge is included.</li>
+  </ul>
+
+  <h2>Booking order</h2>
+  <ol>
+    <li>Confirm all four Event Plus registrations, race distance, transport/parking choices, and event emails.</li>
+    <li>Reprice the BOS–JFK and CMH–JFK feeder flights for two adults each, then confirm four seats on the same JFK–AKL Air New Zealand nonstop. Book separate return plans for the Columbus pair (23 Mar) and Boston pair (30 Mar), allowing generous buffers for JFK connections.</li>
+    <li>Check and reserve the selected Matamata Central Motel Family Unit for 19–21 March first; confirm four-person occupancy, bedding, cancellation terms, and race transport/parking.</li>
+    <li>Reserve Auckland and Rotorua shared-room stays and get written confirmation of occupancy and beds.</li>
+    <li>Book Christchurch–Queenstown domestic/car segments and South Island lodging for Kristen and Alex.</li>
+    <li>Book Te Puia, optional Hobbiton Signature Tour, Milford coach/cruise with transfers, and fixed-time dining after flights/lodging are secure.</li>
+    <li>Recheck hours, road conditions, cancellation windows, baggage rules, and event transport 2–4 weeks before departure.</li>
+  </ol>
+
+  <h2>Source references</h2>
+  <ul>
+    <li><a href="https://www.hobbitontours.com/halflingmarathon/">Official race details and FAQs</a> · <a href="https://adinahotels.com/en/apartments/auckland-britomart/">Adina Auckland Britomart</a> · <a href="https://www.matamatacentralmotel.co.nz/accommodation-matamata.html">Matamata Central Motel room types</a></li>
+    <li><a href="https://www.hobbitontours.com/experiences/hobbiton-movie-set-tour/">Hobbiton Signature Tour</a> · <a href="https://regalpalms.co.nz/accommodation/">Regal Palms Rotorua</a> · <a href="https://hotel115.co.nz/">Hotel 115 Christchurch</a></li>
+    <li><a href="https://www.peppers.co.nz/bluewater/">Peppers Bluewater Resort</a> · <a href="https://novotelqueenstownlakeside.co.nz/accommodation/lakeside-twin-room/">Novotel Queenstown Lakeside Twin Room</a></li>
+    <li><a href="https://www.tepuia.com/experiences/">Te Puia experiences</a> · <a href="https://www.realnz.com/en/experiences/day-cruises/milford-sound-signature-cruise/">RealNZ Milford Sound cruise</a> · <a href="https://queenstown.skyline.co.nz/">Skyline Queenstown</a></li>
+    <li><a href="https://www.americanexpress.com/en-us/travel/platinum-card-hotel-programs/">Amex Platinum hotel-program terms</a> · <a href="https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/">NZeTA guidance</a> · <a href="https://www.travellerdeclaration.govt.nz/">New Zealand Traveller Declaration</a></li>
+    <li><a href="Travel%20Suggestions/Itinerary%20Highlights_Final.md">Travel Suggestions sample itinerary</a></li>
+  </ul>
+  <footer>
+    <p>All opening times, prices, availability, and booking terms are subject to change. Reconfirm directly with each operator before payment.</p>
+  </footer>
+</main>
+<script>
+  const themeToggle = document.querySelector("#theme-toggle");
+  const root = document.documentElement;
+  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function updateThemeToggle() {
+    const isDark = root.style.colorScheme
+      ? root.style.colorScheme === "dark"
+      : systemTheme.matches;
+    themeToggle.textContent = isDark ? "☀️" : "🌙";
+    themeToggle.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
+    themeToggle.title = isDark ? "Switch to light theme" : "Switch to dark theme";
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+  }
+
+  themeToggle.addEventListener("click", () => {
+    const isDark = root.style.colorScheme
+      ? root.style.colorScheme === "dark"
+      : systemTheme.matches;
+    root.style.colorScheme = isDark ? "light" : "dark";
+    updateThemeToggle();
+    try {
+      localStorage.setItem("nz-itinerary-theme", root.style.colorScheme);
+    } catch (error) {
+      console.warn("Could not save the theme preference.", error);
+    }
+  });
+
+  if (typeof systemTheme.addEventListener === "function") {
+    systemTheme.addEventListener("change", updateThemeToggle);
+  } else {
+    systemTheme.addListener(updateThemeToggle);
+  }
+  themeToggle.hidden = false;
+  updateThemeToggle();
+</script>
+</body>
+</html>
