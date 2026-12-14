@@ -28,7 +28,7 @@
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
     main { max-width: 1050px; margin: 2rem auto; padding: clamp(1.25rem, 4vw, 3rem); background: var(--paper); box-shadow: 0 8px 32px var(--shadow); }
-    h1, h2, h3 { line-height: 1.2; color: var(--accent); }
+    h1, h2, h3, h4 { line-height: 1.2; color: var(--accent); }
     h1 { margin: 0 0 .4rem; font-size: clamp(2rem, 5vw, 3.1rem); }
     h2 { margin-top: 2.4rem; padding-bottom: .4rem; border-bottom: 2px solid var(--line); }
     h3 { margin-bottom: .35rem; }
@@ -52,7 +52,10 @@
     table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
     th, td { padding: .7rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
     th { background: var(--table-head); }
-    .day { margin: 1.15rem 0; padding: .25rem 0 .25rem 1rem; border-left: 3px solid var(--line); break-inside: avoid; }
+    .day { margin: 1rem 0; padding: 1rem 1.2rem; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: .55rem; background: var(--card); break-inside: avoid; }
+    .day h4 { margin: 0 0 .7rem; font-size: 1.1rem; }
+    .day ul { margin: 0; padding-left: 1.25rem; }
+    .day li + li { margin-top: .45rem; }
     footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
     @media (max-width: 650px) { main { margin: 0; padding: 1.15rem; } table { display: block; overflow-x: auto; } }
     @media print { :root { color-scheme: light !important; } body { background: #fff; } main { max-width: none; margin: 0; padding: 0; box-shadow: none; } .theme-toggle, .skip-link, .trip-nav { display: none; } a { color: inherit; } }
@@ -168,41 +171,159 @@
   <p>The official race shuttle pickup locations are Matamata and Cambridge. Plan transport and race parking for the rural venue; allow about 45 minutes each way from the central Novotel. Check the hotel's parking availability and fees.</p>
 
   <h2 id="daily-plan">Day-by-day plan</h2>
-  <h3>Shared week â€” all four travelers</h3>
-  <article class="day"><h3>Mon, 15 Mar â€” Depart the U.S.</h3><p><strong>Boston pair:</strong> Delta BOS 1:20 pm â†’ JFK 2:50 pm. <strong>Columbus pair:</strong> Delta CMH 7:10 am â†’ JFK 9:03 am. All times are local; allow 5 hr 35 min and 9 hr 22 min respectively at JFK. All four board Air New Zealand's nonstop JFK 8:25 pm Mon 15 Mar â†’ AKL 7:30 am Wed 17 Mar (local).</p></article>
-  <article class="day"><h3>Wed, 17 Mar â€” Arrive Auckland</h3><p>Arrive at AKL, complete border and biosecurity formalities, and transfer to Adina Auckland Britomart for one night (confirm the stay is 17â€“18 March). Keep the day light: food, water, a short waterfront walk, and an early night. Stay Auckland.</p></article>
-  <article class="day"><h3>Thu, 18 Mar â€” Auckland to Hobbiton, then Hamilton</h3><p>Check out of Adina and drive directly to <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Shire%27s+Rest+501+Buckland+Road+Hinuera+New+Zealand">The Shire's Rest</a> for the booked 4:00 pm Hobbiton Movie Set Signature Departure. Arrive by 3:40 pm for check-in; check-in closes five minutes before departure. The guided tour lasts about 2½ hours. Booking: four adults, NZ$130 per adult, NZ$520 total including GST, paid in full. Location: 501 Buckland Road, Hinuera, Matamata 3472. Afterward, drive about 45 minutes to <a href="https://all.accor.com/hotel/2159/index.en.shtml">Novotel Hamilton Tainui</a>, 7 Alma Street. Check-in begins at 2:00 pm; advise the hotel of the evening arrival. The Novotel confirmation lists 3 adults, so arrange accommodation for the fourth adult. The previously planned Rangitoto summit hike does not fit before this fixed-time tour; it needs a separate Auckland day or a change to the tour booking. Stay Hamilton.</p></article>
-  <article class="day"><h3>Fri, 19 Mar — Hamilton Gardens, bib pickup and pasta dinner</h3><p>Visit the <a href="https://hamiltongardens.co.nz/hamilton-gardens-visit-gardens/japanese-garden-of-contemplation">Japanese Garden of Contemplation</a> at Hamilton Gardens after the enclosed gardens open at 10:00 am. Allow 1½–2 hours. Budget NZ$110 total for four; this is planned but not booked, so confirm the price when booking. Have a light lunch, then leave Hamilton around 2:15 pm to reach The Hub at The Shire's Rest for bib pickup as it opens at 3:00 pm; allow about 45 minutes each way. Return to Hamilton for a 6:00 pm carbo-load dinner at <a href="https://caffecentrale.co.nz/">Caffé Centrale</a>, 10 Alma Street. Its official site describes traditional Italian dinners and says it serves dinner daily from 5:00 pm until late; see the <a href="https://caffecentrale.co.nz/menus.aspx">menu</a>. <strong>Not booked:</strong> call +64 7 838 1013 to reserve for four and reconfirm Friday hours. If bib pickup runs late, <a href="https://www.reggies.co.nz/">Reggie's</a> is a later backup for pizza and pasta; it is at 401 Grey Street, is open daily until late, and has an <a href="https://www.reggies.co.nz/book">official booking page</a>. Choose familiar pasta or another comfortable high-carbohydrate meal; avoid making race-eve dinner unusually heavy. Stay Hamilton.</p></article>
-  <article class="day"><h3>Sat, 20 Mar — Middle-earth race</h3><p>Eleventy-first Run starts at 3:10 pm; walk starts at 3:20 pm; prizegiving is at 6:00 pm. Allow generous time for check-in, warm-up, and transport. After prizegiving, drive about 45 minutes back to Hamilton. Aim for 8:00 pm post-race drinks and casual food at <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Londoner+596+Victoria+Street+Hamilton+New+Zealand">The Londoner</a>, an English pub and restaurant at 596 Victoria Street. <strong>Not reserved:</strong> confirm Saturday opening and food service, and arrange seating for four in advance. Stay Hamilton.</p></article>
-  <article class="day"><h3>Sun, 21 Mar — Hamilton to Rotorua</h3><p>Check out of Novotel Hamilton Tainui and drive to Rotorua to check in at <a href="https://www.aurarotorua.co.nz/">Aura Accommodation</a> (to be reserved). Confirm the room accommodates all four adults, and verify bedding, total and terms. If energy allows, walk a forest loop in <a href="https://www.redwoods.co.nz/">Whakarewarewa Forest</a> and add the <a href="https://www.treewalk.co.nz/">Redwoods Treewalk</a> after dark. Stay Rotorua.</p></article>
-  <article class="day"><h3>Mon, 22 Mar â€” Rotorua geothermal trails</h3><p>Start with <a href="https://www.tepuia.com/experiences/">Te Puia's Te RÄ guided experience</a> at 9:00 am, then walk the geothermal paths at <a href="https://www.waiotapu.co.nz/">Wai-O-Tapu Thermal Wonderland</a>. The Hobbiton tour is already booked for 18 March, so keep this day for Rotorua and allow time to return to the hotel. Stay Rotorua.</p></article>
-  <article class="day"><h3>Tue, 23 Mar â€” Groups split</h3><p><strong>Michelle and Marco:</strong> drive Rotorua to AKL, return the North Island car, then fly Air New Zealand NZ28 AKL 7:50 pm â†’ IAH 3:15 pm and United UA2086 IAH 8:03 pm â†’ CMH 11:43 pm (all local; arrive in Columbus Tuesday). The Houston connection is 4 hr 48 min; book both legs on one protected ticket. <strong>Kristen and Alex:</strong> leave Rotorua late morning, return the North Island car, and fly Air New Zealand NZ563 AKL 6:00 pm â†’ CHC 7:25 pm. Pick up the South Island rental car and check in at Hotel 115. Stay Christchurch.</p></article>
-
-  <h3>Shared-week meals — 15–23 March</h3>
-  <p>Suggestions only; nothing below is reserved. Recheck hours, menus, dietary needs and availability for the actual dates, and allow time for travel and parking.</p>
-  <table tabindex="0" aria-label="Shared-week lunch and dinner suggestions">
-    <thead><tr><th>Date</th><th>Lunch</th><th>Dinner</th></tr></thead>
-    <tbody>
-      <tr><td>Mon 15 Mar</td><td>Flexible airport lunch at JFK during the layover; check the terminal after flights are booked.</td><td>Eat at JFK before the 8:25 pm flight or on board; confirm airline meal service.</td></tr>
-      <tr><td>Tue 16 Mar / date-line crossing</td><td>In flight: bring familiar snacks and confirm the airline's meal service.</td><td>In flight; meal timing depends on the airline and time-zone crossing.</td></tr>
-      <tr><td>Wed 17 Mar</td><td><a href="https://www.sanford.co.nz/afm/">Auckland Fish Market</a>, 22 Jellicoe Street: Vietnamese, sushi or seafood options. Several eateries list Wednesday hours from 11 am.</td><td><a href="https://depoteatery.co.nz/">Depot</a> for New Zealand small plates, such as green-lipped mussels or snapper sliders if on the current menu. Walk-ins only; groups of four or more share one bill. Confirm dinner hours.</td></tr>
-      <tr><td>Thu 18 Mar</td><td>Arrive early at <a href="https://www.hobbitontours.com/discover/the-shires-rest/">The Shire's Rest Cafe</a> for a country-cafe lunch before Hobbiton. The menu is served until 2:30 pm and cabinet food until 3:30 pm; confirm hours and allow time for 3:40 pm check-in.</td><td>After the tour and drive to Hamilton, try Novotel's <a href="https://all.accor.com/hotel/2159/index.en.shtml">Restaurant on Alma</a> for Pacific Rim-inspired food. Call to confirm the kitchen can serve the group after an approximately 7:15 pm arrival; otherwise arrange takeaway en route.</td></tr>
-      <tr><td>Fri 19 Mar</td><td><a href="https://hamiltongardens.co.nz/plan-your-visit-to-hamilton-gardens/">Hamilton Gardens Café</a> for a light, familiar lunch; current weekday hours are 9 am–4 pm. Leave Hamilton around 2:15 pm for bib pickup.</td><td><strong>6 pm:</strong> <a href="https://caffecentrale.co.nz/">Caffé Centrale</a> for the existing Italian carbo-load plan; not booked. <a href="https://www.reggies.co.nz/book">Reggie's</a> remains the backup.</td></tr>
-      <tr><td>Sat 20 Mar</td><td>Have an early, familiar lunch around 11–11:30 am at <a href="https://all.accor.com/hotel/2159/index.en.shtml">Restaurant on Alma</a> if lunch service is confirmed, or bring a familiar sandwich. Allow time for the drive and check-in before the 3:10 pm run; bring water and a snack.</td><td>After the 6 pm awards, aim for <strong>8 pm</strong> at <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Londoner+596+Victoria+Street+Hamilton+New+Zealand">The Londoner</a>, as already planned; not reserved. Confirm Saturday food service.</td></tr>
-      <tr><td>Sun 21 Mar</td><td>After the Hamilton–Rotorua drive, try <a href="https://www.pigandwhistle.co.nz/">Pig &amp; Whistle</a> for casual pub food in Rotorua's former police station; its menu is advertised from 11:30 am daily.</td><td><a href="https://www.rotoruanz.com/visit/eat-drink/atticus-finch">Atticus Finch</a> on Eat Streat for contemporary New Zealand shared plates. Confirm Sunday hours and a table for four; leave time for the optional night Treewalk.</td></tr>
-      <tr><td>Mon 22 Mar</td><td>After the 9 am Te Rā tour, book an <strong>11:30 am</strong> <a href="https://ecommerce.tepuia.com/buffet-hangi-lunch">Pātaka Kai hāngī lunch</a>: traditional earth-cooked food, rēwena bread and other dishes overlooking the geothermal valley. The site advertises NZ$60 per adult (NZ$240 for four), subject to date-specific price and availability; bookings essential. Then drive to Wai-O-Tapu, whose published final admission is 3 pm.</td><td>Return to Rotorua for Indian dishes at <a href="https://www.rotoruanz.com/visit/eat-drink/chimney-indian-restaurant">Chimney</a>; check Monday dinner hours and book if needed. Alternatively choose the <a href="https://ecommerce.tepuia.com/te-p%C5%8D-indigenous-experience">Te Pō hāngī dinner and Māori cultural performance</a> instead of the hāngī lunch and Chimney: it begins at 5:30 pm, requires booking, and may offer an Aura shuttle. Check price and timing; do not book both hāngī meals unless desired.</td></tr>
-      <tr><td>Tue 23 Mar</td><td>Pick up lunch or sandwiches in Rotorua before leaving, then eat at a rest stop or at AKL. Allow about three hours driving plus car return and airline check-in; no leisurely detour.</td><td>Eat early at AKL before the groups split and their evening flights, or use onboard meal service if confirmed. Kristen and Alex can instead seek a late meal after landing in Christchurch; verify kitchen hours rather than rely on a tight reservation.</td></tr>
-    </tbody>
-  </table>
-
-  <h3>Boston pair â€” South Island extension</h3>
-  <article class="day"><h3>Wed, 24 Mar â€” Christchurch Port Hills</h3><p>Spend the day on the Port Hills: hike the Bridle Path or connect the Crater Rim tracks for broad views across Christchurch, Lyttelton Harbour, and Banks Peninsula. Choose a route length that leaves time to return the rental car and prepare for the next day's drive. Dinner at <a href="https://riverside.nz/">Riverside Market</a>. Stay Christchurch.</p></article>
-  <article class="day"><h3>Thu, 25 Mar â€” Christchurch to Lake Tekapo</h3><p>Drive about 3 hours to Lake Tekapo, then hike the <a href="https://www.google.com/maps/search/?api=1&amp;query=Mount+John+Summit+Circuit+Lake+Tekapo">Mt John Summit Circuit</a> for lake and Mackenzie Basin views. Finish with the <a href="https://www.darkskyproject.co.nz/">Dark Sky Project</a> if skies and energy cooperate. Stay Lake Tekapo.</p></article>
-  <article class="day"><h3>Fri, 26 Mar â€” Hooker Valley, then Queenstown</h3><p>Leave Tekapo early and complete the <a href="https://www.doc.govt.nz/hooker-valley-track">Hooker Valley Track</a> at Aoraki/Mount Cook: 10 km return, about 3 hours, with glacier and alpine views. Then drive to Queenstown; allow 4â€“5 hours of wheel time plus stops and share the driving. Stay Queenstown.</p></article>
-  <article class="day"><h3>Sat, 27 Mar â€” Queenstown Hill hike</h3><p>Hike the <a href="https://www.google.com/maps/search/?api=1&amp;query=Queenstown+Hill+Time+Walk">Queenstown Hill Time Walk</a> for a steep climb and panoramic lake and mountain views. Spend the afternoon in town or add the <a href="https://queenstown.skyline.co.nz/">Skyline gondola/luge</a>. Dinner: <a href="https://www.fergburger.com/">Fergburger</a> or reserve <a href="https://www.bluekanu.co.nz/">Blue Kanu</a>. Stay Queenstown.</p></article>
-  <article class="day"><h3>Sun, 28 Mar â€” Milford Sound day tour</h3><p>Choose the <a href="https://www.realnz.com/en/experiences/day-cruises/milford-sound-day-trip-from-queenstown/">RealNZ day trip from Queenstown</a>, which includes return coach and cruise, rather than a cruise-only ticket. Expect a very long day; confirm pickup, lunch, availability and cancellation terms. Stay Queenstown.</p></article>
-  <article class="day"><h3>Mon, 29 Mar â€” Arrowtown trail day</h3><p>Drive to Arrowtown and hike the <a href="https://www.google.com/maps/search/?api=1&amp;query=Sawpit+Gully+Loop+Track+Arrowtown">Sawpit Gully Loop Track</a>, then explore the historic settlement and riverside paths. Finish with a farewell dinner in Queenstown. Stay Queenstown.</p></article>
-  <article class="day"><h3>Tue, 30 Mar â€” Fly home</h3><p><strong>Kristen and Alex:</strong> return the rental car and fly Air New Zealand NZ616 ZQN 12:15 pm â†’ AKL 2:05 pm, NZ6 AKL 8:15 pm â†’ LAX 12:20 pm, then United UA2210 LAX 10:55 pm â†’ BOS 7:18 am Wed 31 Mar (all times local). Book as one protected itinerary; the Auckland connection is 6 hr 10 min and Los Angeles connection is 10 hr 35 min.</p></article>
+  <p>All times are local. Flights are the options we found, not confirmed bookings. Meals are ideas unless a reservation is noted; check hours and availability before we go. In a New Zealand emergency, call <strong>111</strong>.</p>
+  <h3>The four of us — North Island</h3>
+  <article class="day">
+    <h4>Mon, 15 Mar — Off to New Zealand!</h4>
+    <ul>
+      <li><strong>Michelle &amp; Marco:</strong> CMH 7:10 am → JFK 9:03 am.</li>
+      <li><strong>Kristen &amp; Alex:</strong> BOS 1:20 pm → JFK 2:50 pm.</li>
+      <li><strong>Together:</strong> Air New Zealand JFK 8:25 pm → Auckland 7:30 am on Wednesday, 17 March. All times are local.</li>
+      <li><strong>Food:</strong> Grab lunch and dinner at JFK or eat dinner on the plane. Check what&#39;s included with the flight and bring snacks.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Tue, 16 Mar — In flight</h4>
+    <ul>
+      <li>Cross the international date line on the way to Auckland. Meal times depend on the flight schedule.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Wed, 17 Mar — Auckland</h4>
+    <ul>
+      <li><strong>7:30 am:</strong> Land at AKL, get through border and biosecurity checks, and head to <a href="https://www.tfehotels.com/en/hotels/adina-apartment-hotels/auckland-britomart/">Adina Auckland Britomart</a>, 2 Tapora Street, Auckland 1010; <a href="tel:+6493938200">+64 9 393 8200</a>. Confirm our one-night stay for 17–18 March.</li>
+      <li><strong>Lunch:</strong> <a href="https://www.sanford.co.nz/afm/">Auckland Fish Market</a>, 22 Jellicoe Street, Auckland 1010 — sushi, Vietnamese or seafood. For enquiries: <a href="mailto:hello@afm.co.nz">hello@afm.co.nz</a>. Several vendors currently open at 11 am on Wednesdays.</li>
+      <li><strong>Afternoon:</strong> Keep it easy with a walk along the waterfront.</li>
+      <li><strong>Dinner:</strong> <a href="https://depoteatery.co.nz/">Depot</a>, 86 Federal Street, Auckland 1010; <a href="tel:+6493637048">+64 9 363 7048</a>. New Zealand small plates may include green-lipped mussels and snapper sliders. Walk-ins only, with one bill for groups of four or more; check dinner hours.</li>
+      <li><strong>Stay:</strong> Auckland.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Thu, 18 Mar — Hobbiton and Hamilton</h4>
+    <ul>
+      <li><strong>Morning:</strong> Check out and drive to <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Shire%27s+Rest+501+Buckland+Road+Hinuera+New+Zealand">The Shire&#39;s Rest</a>, 501 Buckland Road, Hinuera, Matamata 3472; Hobbiton <a href="tel:+6478881505">+64 7 888 1505</a>.</li>
+      <li><strong>Lunch:</strong> <a href="https://www.hobbitontours.com/discover/the-shires-rest/">The Shire&#39;s Rest Cafe</a>. Its blackboard and snack menu currently runs until 2:30 pm, and cabinet food until 3:30 pm. Check hours and leave plenty of time for check-in.</li>
+      <li><strong>3:40 pm:</strong> Check in for our <strong>booked</strong> 4 pm Hobbiton Signature Departure. Check-in closes five minutes before departure.</li>
+      <li><strong>4 pm:</strong> Hobbiton tour — about 2&#189; hours. Paid in full: NZ$520 for four, including GST. Confirmation: see private itinerary.</li>
+      <li><strong>Evening:</strong> Drive about 45 minutes to <a href="https://all.accor.com/hotel/2159/index.en.shtml">Novotel Hamilton Tainui</a>, 7 Alma Street, Hamilton; <a href="tel:+6478381366">+64 7 838 1366</a>. Booked for 18–21 March; confirmation in private itinerary. NZ$1,122 is due at the hotel; cancellation is free before 6 pm local time on 17 March, then the first night is charged. The booking lists only three adults, so we still need to arrange a place for the fourth. Let the hotel know we&#39;re arriving in the evening.</li>
+      <li><strong>Dinner:</strong> Try the hotel&#39;s <a href="https://all.accor.com/hotel/2159/index.en.shtml">Restaurant on Alma</a>, around 7:15 pm or later. Call to check the kitchen will still be open; otherwise pick up takeaway on the way.</li>
+      <li><strong>Stay:</strong> Hamilton. Rangitoto won&#39;t fit before the tour; save it for another Auckland day.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Fri, 19 Mar — Gardens, bibs and pasta</h4>
+    <ul>
+      <li><strong>10 am:</strong> Visit the <a href="https://hamiltongardens.co.nz/hamilton-gardens-visit-gardens/japanese-garden-of-contemplation/">Japanese Garden of Contemplation</a> at Hamilton Gardens, Hungerford Crescent, Hamilton; <a href="tel:+6478386782">+64 7 838 6782</a>. Allow 1&#189;–2 hours. Not booked; budget NZ$110 for four and confirm the ticket price.</li>
+      <li><strong>Lunch:</strong> Something light at <a href="https://hamiltongardens.co.nz/plan-your-visit-to-hamilton-gardens/">Hamilton Gardens Caf&#233;</a>. Current weekday hours are 9 am–4 pm.</li>
+      <li><strong>2:15 pm:</strong> Leave Hamilton for The Shire&#39;s Rest, 501 Buckland Road, Hinuera; <a href="tel:+6478881505">+64 7 888 1505</a>. Allow about 45 minutes each way; early bib pickup at The Hub starts at 3 pm. Find our individual race entry details in Event Plus.</li>
+      <li><strong>6 pm dinner:</strong> <a href="https://caffecentrale.co.nz/">Caff&#233; Centrale</a>, 10 Alma Street, for pasta. <strong>Not booked:</strong> call <a href="tel:+6478381013">+64 7 838 1013</a> for a table for four and confirm Friday hours. <a href="https://caffecentrale.co.nz/menus.aspx">Menu</a>.</li>
+      <li><strong>Backup:</strong> <a href="https://www.reggies.co.nz/book">Reggie&#39;s</a>, 401 Grey Street; <a href="tel:080047344437">0800 4 REGGIES</a> from within New Zealand, if bib pickup runs late. Neither restaurant is reserved.</li>
+      <li><strong>Stay:</strong> Hamilton.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Sat, 20 Mar — Race day!</h4>
+    <ul>
+      <li><strong>11–11:30 am lunch:</strong> Eat something familiar at <a href="https://all.accor.com/hotel/2159/index.en.shtml">Restaurant on Alma</a> if lunch service is available, or pack sandwiches. Bring water and a snack.</li>
+      <li><strong>Before the race:</strong> Head to The Shire&#39;s Rest, 501 Buckland Road, Hinuera; <a href="tel:+6478881505">+64 7 888 1505</a>. Allow time for the drive, check-in and warm-up. Confirm our parking pass or event shuttle arrangements; check individual entry details in Event Plus. Food is available to buy in the event village afterward.</li>
+      <li><strong>3:10 pm:</strong> Eleventy-first Run starts. The walk starts at 3:20 pm.</li>
+      <li><strong>6 pm:</strong> Prizegiving, then about 45 minutes back to Hamilton.</li>
+      <li><strong>Around 8 pm:</strong> Drinks and casual food at <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Londoner+596+Victoria+Street+Hamilton+New+Zealand">The Londoner</a>, 596 Victoria Street, Hamilton; <a href="tel:+6478399941">+64 7 839 9941</a>. <strong>Not reserved:</strong> confirm Saturday food service and seating for four.</li>
+      <li><strong>Stay:</strong> Hamilton.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Sun, 21 Mar — Rotorua</h4>
+    <ul>
+      <li><strong>Morning:</strong> Check out and drive to Rotorua.</li>
+      <li><strong>Lunch:</strong> <a href="https://www.pigandwhistle.co.nz/">Pig &amp; Whistle</a>, corner of Haupapa and Tutanekai Streets, Rotorua; <a href="tel:+6473473025">+64 7 347 3025</a>. The menu is currently advertised from 11:30 am daily.</li>
+      <li><strong>Stay:</strong> <a href="https://www.aurarotorua.co.nz/">Aura Accommodation</a>, 1078 Whakaue Street, Rotorua 3010; <a href="tel:+6473488134">+64 7 348 8134</a>. Selected but <strong>not booked</strong>; confirm space for all four, the beds, total and cancellation terms.</li>
+      <li><strong>Afternoon:</strong> If we&#39;re up for it, walk a loop in <a href="https://www.redwoods.co.nz/">Whakarewarewa Forest</a>, starting near the visitor centre on Tītokorangi Drive.</li>
+      <li><strong>Dinner:</strong> <a href="https://www.rotoruanz.com/visit/eat-drink/atticus-finch">Atticus Finch</a>, 1106 Tutanekai Street, Rotorua; <a href="tel:+6474600400">+64 7 460 0400</a>. Shared plates; check Sunday hours and a table for four.</li>
+      <li><strong>After dark:</strong> Optional <a href="https://www.treewalk.co.nz/">Redwoods Treewalk</a>, 1 Tītokorangi Drive, Rotorua; <a href="tel:+64275361010">+64 27 536 1010</a>. Check hours and leave enough time after dinner.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Mon, 22 Mar — Geysers and hāngī</h4>
+    <ul>
+      <li><strong>9 am:</strong> <a href="https://www.tepuia.com/experiences/">Te Puia Te Rā guided tour</a>, 20 Hemo Road, Rotorua 3010; <a href="tel:+6473489047">+64 7 348 9047</a>. Planned, not booked. Allow 90 minutes and arrive 15 minutes early.</li>
+      <li><strong>11:30 am lunch:</strong> <a href="https://ecommerce.tepuia.com/buffet-hangi-lunch">Pātaka Kai hāngī buffet</a> for earth-cooked food and rēwena bread. Booking required; currently advertised at NZ$60 per adult / NZ$240 for four. Check the price and availability for our date.</li>
+      <li><strong>Afternoon:</strong> <a href="https://www.waiotapu.co.nz/">Wai-O-Tapu Thermal Wonderland</a>, 201 Waiotapu Loop Road, Rotorua 3073; <a href="tel:+6473666333">+64 7 366 6333</a>. Current final admission is 3 pm; confirm hours before the trip.</li>
+      <li><strong>Dinner:</strong> <a href="https://www.indianstar.co.nz/">Indian Star</a>, 1118 Tutanekai Street, Rotorua; <a href="tel:+6473436222">+64 7 343 6222</a>. Its current listing advertises Monday dinner; check hours and book if needed. Chimney currently lists Monday as closed.</li>
+      <li><strong>Alternative:</strong> Skip the hāngī lunch and Indian Star and choose <a href="https://ecommerce.tepuia.com/te-p%C5%8D-indigenous-experience">Te Pō</a> at Te Puia for a 5:30 pm hāngī dinner and Māori cultural performance instead. Booking is essential; check the price, timing and possible Aura shuttle. The Te Pō combo includes a guided tour, so check before also booking Te Rā. Find another lunch before Wai-O-Tapu.</li>
+      <li><strong>Stay:</strong> Rotorua.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Tue, 23 Mar — Airport and separate flights</h4>
+    <ul>
+      <li><strong>Late morning:</strong> Leave Rotorua for Auckland Airport together. Allow about three hours for the drive, plus car return and check-in.</li>
+      <li><strong>Lunch:</strong> Pick up sandwiches in Rotorua and eat at a rest stop or at AKL.</li>
+      <li><strong>Kristen &amp; Alex:</strong> Proposed Air New Zealand NZ563, AKL 6 pm → Christchurch 7:25 pm. Pick up the South Island car and check in at <a href="https://hotel115.co.nz/">Hotel 115</a>, 115 Worcester Street, Christchurch 8011; <a href="tel:+6439282434">+64 3 928 2434</a>. Hotel selected, not confirmed.</li>
+      <li><strong>Michelle &amp; Marco:</strong> Proposed Air New Zealand NZ28, AKL 7:50 pm → Houston 3:15 pm, then United UA2086, Houston 8:03 pm → Columbus 11:43 pm. All local times; book the connecting flights on one protected ticket.</li>
+      <li><strong>Dinner:</strong> Eat at AKL before the flights or on board if a meal is included. If we wait until Christchurch, check late kitchen hours first.</li>
+      <li><strong>Stay:</strong> Kristen and Alex in Christchurch; Michelle and Marco fly home.</li>
+    </ul>
+  </article>
+  <h3>Kristen &amp; Alex — South Island</h3>
+  <article class="day">
+    <h4>Wed, 24 Mar — Christchurch</h4>
+    <ul>
+      <li><strong>Day:</strong> Hike the <a href="https://www.google.com/maps/search/?api=1&amp;query=Christchurch+Gondola+Bridle+Path+Road">Bridle Path</a> from the gondola car park on Bridle Path Road, Heathcote, or part of the Crater Rim tracks. Check the trail and pick a route that leaves time to get ready for tomorrow&#39;s drive.</li>
+      <li><strong>Dinner:</strong> <a href="https://riverside.nz/">Riverside Market</a>, 96 Oxford Terrace, Christchurch 8011; <a href="tel:+64277705599">+64 27 770 5599</a>. Check individual food stall hours.</li>
+      <li><strong>Stay:</strong> Christchurch.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Thu, 25 Mar — Lake Tekapo</h4>
+    <ul>
+      <li><strong>Drive:</strong> Christchurch to Lake Tekapo, about 3 hours.</li>
+      <li><strong>Hike:</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Mount+John+Summit+Circuit+Lake+Tekapo">Mt John Summit Circuit</a>, starting near Tekapo Springs at the end of Lakeside Drive. Check trail access and parking signs.</li>
+      <li><strong>Evening:</strong> Optional <a href="https://www.darkskyproject.co.nz/">Dark Sky Project</a>, 1 Motuariki Lane, Lake Tekapo 7999; <a href="tel:+6436806960">+64 3 680 6960</a>. Confirm tour, check-in and weather policy; not booked.</li>
+      <li><strong>Stay:</strong> <a href="https://all.accor.com/hotel/B3Q7/index.en.shtml">Peppers Bluewater Resort</a>, State Highway 8, Lake Tekapo; <a href="tel:+6436807000">+64 3 680 7000</a>. Selected, not booked.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Fri, 26 Mar — Aoraki / Mount Cook and Queenstown</h4>
+    <ul>
+      <li><strong>Morning:</strong> Leave Tekapo early and walk the <a href="https://www.doc.govt.nz/hooker-valley-track">Hooker Valley Track</a> — 10 km return, about 3 hours. Start at White Horse Hill car park, at the end of Hooker Valley Road. DOC Aoraki / Mount Cook Visitor Centre: <a href="tel:+6434351186">+64 3 435 1186</a>. Check track conditions and parking.</li>
+      <li><strong>Drive:</strong> Continue to Queenstown. Allow 4–5 hours of driving for the day, plus stops, and share the driving.</li>
+      <li><strong>Stay:</strong> <a href="https://all.accor.com/hotel/5308/index.en.shtml">Novotel Queenstown Lakeside</a>, corner of Earl Street and Marine Parade, Queenstown 9300; <a href="tel:+6434427750">+64 3 442 7750</a>. Selected, not booked.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Sat, 27 Mar — Queenstown</h4>
+    <ul>
+      <li><strong>Hike:</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Queenstown+Hill+Time+Walk">Queenstown Hill Time Walk</a>, starting at Belfast Terrace.</li>
+      <li><strong>Afternoon:</strong> Explore town or try the <a href="https://queenstown.skyline.co.nz/">Skyline gondola and luge</a>, 53 Brecon Street, Queenstown; <a href="tel:+6434410101">+64 3 441 0101</a>.</li>
+      <li><strong>Dinner:</strong> <a href="https://www.fergburger.com/">Fergburger</a>, 42 Shotover Street; <a href="tel:+6434411232">+64 3 441 1232</a>, or book <a href="https://www.bluekanu.co.nz/">Blue Kanu</a>, 16 Church Street; <a href="tel:+6434426060">+64 3 442 6060</a>. Both in Queenstown.</li>
+      <li><strong>Stay:</strong> Queenstown.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Sun, 28 Mar — Milford Sound</h4>
+    <ul>
+      <li><strong>Day trip:</strong> <a href="https://www.realnz.com/en/experiences/day-cruises/milford-sound-day-trip-from-queenstown/">RealNZ coach and cruise from Queenstown</a>. Choose the return coach and cruise, not a cruise-only ticket.</li>
+      <li><strong>Before booking:</strong> Check pickup location and time, lunch, availability and cancellation terms. RealNZ: <a href="tel:+6432496000">+64 3 249 6000</a>; its Queenstown visitor centre is 88 Beach Street, but our pickup point must be confirmed. It&#39;s a long day.</li>
+      <li><strong>Stay:</strong> Queenstown.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Mon, 29 Mar — Arrowtown</h4>
+    <ul>
+      <li><strong>Day:</strong> Drive to Arrowtown, hike the <a href="https://www.google.com/maps/search/?api=1&amp;query=Sawpit+Gully+Loop+Track+Arrowtown">Sawpit Gully Loop Track</a> from the car park near the Chinese Settlement, and wander the historic town and riverside paths.</li>
+      <li><strong>Dinner:</strong> Farewell dinner in Queenstown.</li>
+      <li><strong>Stay:</strong> Queenstown.</li>
+    </ul>
+  </article>
+  <article class="day">
+    <h4>Tue, 30 Mar — Homeward bound</h4>
+    <ul>
+      <li><strong>Morning:</strong> Return the car and head to Queenstown Airport.</li>
+      <li><strong>Proposed flights:</strong> Air New Zealand NZ616, ZQN 12:15 pm → AKL 2:05 pm; NZ6, AKL 8:15 pm → LAX 12:20 pm; United UA2210, LAX 10:55 pm → BOS 7:18 am Wednesday, 31 March. All times are local.</li>
+      <li><strong>Before booking:</strong> Keep the flights on one protected ticket and check connections. If the connection can&#39;t be protected or is too tight, consider an Auckland overnight and a 31 March international departure.</li>
+    </ul>
+  </article>
 
   <h2 id="activities">Activity booking guide</h2>
   <p>The Hobbiton tour below is confirmed; other activities are pending. Optional experiences are choices, not commitments. Check the date, group size, start time, cancellation terms and transport at checkout.</p>
